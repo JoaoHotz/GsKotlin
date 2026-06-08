@@ -48,7 +48,7 @@ Tela inicial do app. Exibe:
 - Botão para acessar a lista de alertas
 - Botão para a tela "Sobre o Projeto"
 
-
+![Tela Principal](app/images/Screenshot_20260527_183633.png)
 
 ### Tela 2 — Lista de Alertas (`TelaListaAlertas`)
 
