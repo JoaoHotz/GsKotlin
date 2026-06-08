@@ -70,6 +70,8 @@ Exibe as informações completas de um alerta selecionado:
 - Descrição técnica do evento
 - Recomendações de ação
 
+  ![Tela Principal](app/images/Screenshot_20260527_183712.png)
+
 ### Tela 4 — Sobre (`TelaSobre`)
 
 Informações sobre o projeto:
@@ -77,6 +79,8 @@ Informações sobre o projeto:
 - Satélites monitorados
 - ODS da ONU relacionados (ODS 9, 11 e 13)
 - Créditos da Global Solution
+
+  ![Tela Principal](app/images/Screenshot_20260527_183747.png)
 
 ---
 
