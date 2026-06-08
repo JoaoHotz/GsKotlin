@@ -57,6 +57,8 @@ Lista todos os alertas ativos. Permite:
 - Ver tipo, título, região e satélite de cada alerta
 - Clicar em um alerta para ver os detalhes
 
+  ![Tela Principal](app/images/Screenshot_20260527_183658.png)
+
 ### Tela 3 — Detalhe do Alerta (`TelaDetalheAlerta`)
 
 Exibe as informações completas de um alerta selecionado:
